@@ -137,10 +137,10 @@ footer{background:#0d0f14;color:#c9ced8;padding:32px 0;font-size:14px}footer .w{
 <h2>Questions</h2>
 <details><summary>Is the free version really free?</summary><p>Yes. Unlimited invoices and proposals, no account, no card. The only difference is a small Billable footer and one template.</p></details>
 <details><summary>Where is my data stored?</summary><p>Only in your browser on this device. Nothing is sent to a server. Clearing your browser data removes drafts, so export a PDF of anything you send.</p></details>
-<details><summary>How do I get Pro after paying?</summary><p>Checkout emails you a download link right away. Open the file in Chrome, Safari, Edge or Firefox and you are done.</p></details>
-<details><summary>What if it isn't right for me?</summary><p>Email within 14 days of buying and you get a full refund.</p></details>
+<details><summary>How do I get Pro after paying?</summary><p>Right after payment you get a link to download the Pro file, and Paddle emails you a receipt. Open the file in Chrome, Safari, Edge or Firefox and you are done.</p></details>
+<details><summary>What if it isn't right for me?</summary><p>Ask within 14 days of buying and you get a full refund. See the <a href="legal.html#refunds">refund policy</a>.</p></details>
 </div></section>
-<footer class="mk"><div class="w"><span>© 2026 Billable</span><span>Made for freelancers everywhere.</span></div></footer>
+<footer class="mk"><div class="w"><span>© 2026 Billable</span><span><a href="legal.html#terms" style="color:inherit">Terms</a> · <a href="legal.html#privacy" style="color:inherit">Privacy</a> · <a href="legal.html#refunds" style="color:inherit">Refunds</a></span></div></footer>
 
 <div id="toast" role="status" hidden></div>
 <style>#toast{position:fixed;left:50%;bottom:20px;translate:-50% 0;background:#0d0f14;color:#fff;padding:12px 16px;border-radius:10px;width:max-content;max-width:min(92vw,480px);z-index:9;box-shadow:0 8px 30px #0004}#toast a{color:var(--a);font-weight:700}</style>
@@ -148,7 +148,7 @@ footer{background:#0d0f14;color:#c9ced8;padding:32px 0;font-size:14px}footer .w{
 <script>
 {
 const PRO=false;
-const BUY='https://shantorise74.gumroad.com/l/ehozm'; // replace with your Lemon Squeezy / Gumroad checkout link
+const BUY='#pricing'; // replace with your Lemon Squeezy / Gumroad checkout link
 const KEY='billable.v1';
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const pad=n=>String(n).padStart(2,'0'),ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
